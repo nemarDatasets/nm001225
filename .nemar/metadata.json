@@ -1,0 +1,81 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "enriched",
+  "authors": {
+    "Maaike Homan": {
+      "orcid": "0000-0003-2265-6425"
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.6084/m9.figshare.30971284.v1",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1038/s41598-025-92898-6",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.31234/osf.io/u2d8x",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001225",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001225",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Data of paper: \"Neural responses to emotional displays by politicians\"",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "11.08 GB (54 files)"
+  ],
+  "formats": [
+    ".bdf",
+    ".html",
+    ".json",
+    ".md",
+    ".tsv",
+    ".yml"
+  ],
+  "description": "EEG recordings from 51 subject labels (52 recordings in total) collected for a study of neural responses to emotional displays (angry, happy, neutral) by politicians. The study examines mu rhythm event-related desynchronization and alpha suppression in the sensorimotor cortex, and whether it differs when emotions are shown by in-party versus out-party politicians. Data were recorded with a Biosemi system at 512 Hz and are provided in BIDS format as BDF files.",
+  "methods_description": "EEG was recorded with a Biosemi system at a sampling rate of 512 Hz during a mu rhythm task. The BDF files are copied unmodified into BIDS, with only header date, patient and recording fields anonymised.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "mu rhythm"
+    },
+    {
+      "term": "alpha suppression"
+    },
+    {
+      "term": "mu suppression"
+    },
+    {
+      "term": "emotional expression"
+    },
+    {
+      "term": "political polarization"
+    },
+    {
+      "term": "politicians"
+    }
+  ],
+  "source_hash": "ccb386443684b71329132633863bae3ab49e7b3426244099c33fce490426f775"
+}
