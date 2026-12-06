@@ -1,0 +1,25 @@
+{
+  "Name": "Data of paper: \"Neural responses to emotional displays by politicians\"",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Maaike Homan"
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "10.6084/m9.figshare.30971284.v1",
+      "URL": "https://figshare.com/articles/dataset/Data_of_paper_Neural_responses_to_emotional_displays_by_politicians_/30971284/1"
+    }
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1038/s41598-025-92898-6",
+    "https://figshare.com/articles/dataset/Data_of_paper_Neural_responses_to_emotional_displays_by_politicians_/30971284/1",
+    "https://doi.org/10.31234/osf.io/u2d8x"
+  ],
+  "EthicsApprovals": [
+    "The present study has been approved by the Ethics Review Board of the University of Amsterdam (#2021-AISSR-13386) and was performed in accordance with the psychophysiological research regulations."
+  ],
+  "Version": "1.0.1",
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+}

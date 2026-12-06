@@ -1,0 +1,43 @@
+# Data of paper: "Neural responses to emotional displays by politicians"
+
+## What this dataset is
+
+BIDS (raw) EEG dataset: Data of paper: "Neural responses to emotional displays by politicians". This deposit contains 51 participant(s); 52 EEG recording(s); task(s): mu. Source record: https://figshare.com/articles/dataset/Data_of_paper_Neural_responses_to_emotional_displays_by_politicians_/30971284/1.
+Paper: Neural responses to emotional displays by politicians: differential mu and alpha suppression patterns in response to in-party and out?party leaders Authors: Maaike D. Homan, Mohammad Hamdan, Karlijn Hendriks & Diamantis Petropoulos Petalas. OSF page: https://osf.io/dsfgv/?view_only=57f9c76b170f4e7f8fac0be8eebf89b2 Abstract: The high levels of polarization raise concerns about individuals’ decreased ability to empathize and understand the representatives of political out-groups. As such, our political biases may lead us to misunderstand out-group politicians. In the current study, we examine the mu rhythm, a neural oscillation in the sensorimotor cortex related to the processing and understanding of other people’s actions, intentions and emotions. The mu rhythm is particularly responsive towards the emotional expressions of others and sensitive to social biases. Hence, we examine (1) whether the emotions displayed by politicians lead to more mu event-related-desynchronization (mu-ERD), (2) whether it matters which emotion (angry, happy, neutral) is displayed, and (3) whether neural responses differ when emotions are displayed by politicians we support (in-party politician) co
+
+This BIDS dataset contains 52 recordings (52 BDF) from 51 subject labels, 29.5 h of data in total (measured from the file headers).
+
+
+## Citation and contact
+
+Maaike Homan. "Data of paper: "Neural responses to emotional displays by politicians"". https://figshare.com/articles/dataset/Data_of_paper_Neural_responses_to_emotional_displays_by_politicians_/30971284/1. This deposit is a signal-identical BIDS conversion of that release.
+
+## Source
+Upstream record: Data of paper: "Neural responses to emotional displays by politicians", https://doi.org/10.6084/m9.figshare.30971284.v1 (CC-BY-4.0), retrieved 2026-12-06.
+Associated publication: https://doi.org/10.1038/s41598-025-92898-6
+Participant count: the upstream record's description states no participant count (its other files or its paper may); the 51 subject labels come from the upstream file and folder names, and no mapping of labels to participants was added or inferred.
+
+## What was converted
+- Every EEG/physiological recording in BDF format found in the upstream record, one BIDS recording per upstream file. Subject, session, task and run labels come from the upstream file and folder names.
+- EDF/BDF files are copied unmodified (no filtering, resampling or channel removal); only the header date, patient and recording fields were anonymised.
+
+## What was left out
+11 upstream recording file(s) whose path marks them as test, pilot, demo, dummy, practice or training recordings (not participants) were not converted.
+Files of the upstream record that are not recordings are not part of this deposit: 77 .log file(s); 61 .txt file(s); 4 .csv file(s); 3 .rdata file(s); 1 .xlsx file(s). See the upstream record above for those files. No per-subject demographics were added: `participants.tsv` lists the subject labels only.
+
+## Conversion
+
+Packaged as BIDS EEG (`DatasetType`: `raw`) with BIDS sidecars without altering the underlying signal values. Sidecar sampling frequency: 512.0 Hz.
+
+## Licence and ethics status (2026-12-06)
+
+- Licence recorded for this deposit: CC-BY-4.0 (matching the open licence stated by the source record).
+- Ethics approvals recorded in dataset_description.json: The present study has been approved by the Ethics Review Board of the University of Amsterdam (#2021-AISSR-13386) and was performed in accordance with the psychophysiological research regulations.
+
+## At a glance
+
+- 51 participant(s); 52 EEG recording(s); task(s): mu; device (sidecar): Biosemi; sampling 512.0 Hz (conversion is signal-identical; details in Conversion above).
+
+## Licence basis
+
+The Figshare API record states no licence; the licence of this deposit (CC-BY-4.0) is taken from the DataCite rights of the record's DOI 10.6084/m9.figshare.30971284.v1.
