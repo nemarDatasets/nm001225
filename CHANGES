@@ -1,3 +1,8 @@
+1.0.2 2026-12-07
+  - README rewritten: states that this is the raw EEG of the main experiment only, the source record version and licence basis, which source files were converted (52 main-experiment BDF files) and which were left out (11 pilot-named BDF files and all non-recording files), the participant count from the publication and how it relates to the files, the short first file kept for one participant, the task label, the channel layout, and the NeuralReport summary.
+  - Removed the source record's description text and its OSF project link from the README; the OSF project is not a source of this dataset.
+  - Version in dataset_description.json set to 1.0.2.
+
 1.0.1 2026-12-06
   - normalized SourceDatasets DOI to bare identifier.
   - added README citation section.
