@@ -1,11 +1,48 @@
 {
   "version": "2.0",
   "pipeline_stage": "enriched",
+  "title": "Data of paper: \"Neural responses to emotional displays by politicians\"",
+  "description": "Raw 64-channel scalp EEG (BioSemi, 512 Hz) from 51 Dutch participants who watched dynamic emotional displays (angry, happy, neutral) by in-party politicians, out-party politicians and non-politicians. A Go/No-Go mimicry task was used to study mu and alpha suppression. The dataset contains one continuous raw recording per participant, except for one participant who has two recordings (a 2 s file and a ~34 min run-2). Converted to BIDS from a figshare deposit.",
+  "methods_description": "EEG was recorded with a BioSemi ActiveTwo system (64 scalp electrodes, mastoid references M1/M2, horizontal and vertical EOG) at 512 Hz. Each trial presented a 6 s video of an emotional display followed by a Go or No-Go cue to mimic or suppress the expression. Recordings are raw, with no filtering, re-referencing, resampling or epoching.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Maaike Homan": {
       "orcid": "0000-0003-2265-6425"
     }
   },
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "mu suppression"
+    },
+    {
+      "term": "alpha suppression"
+    },
+    {
+      "term": "emotional displays"
+    },
+    {
+      "term": "politicians"
+    },
+    {
+      "term": "Go/No-Go task"
+    },
+    {
+      "term": "mimicry"
+    },
+    {
+      "term": "political psychology"
+    },
+    {
+      "term": "facial expressions"
+    },
+    {
+      "term": "in-party and out-party leaders"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.6084/m9.figshare.30971284.v1",
@@ -20,7 +57,7 @@
     {
       "identifier": "10.31234/osf.io/u2d8x",
       "identifier_type": "DOI",
-      "relation_type": "IsDescribedBy"
+      "relation_type": "References"
     },
     {
       "identifier": "https://github.com/nemarDatasets/nm001225",
@@ -33,14 +70,11 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "Data of paper: \"Neural responses to emotional displays by politicians\"",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
     "eeg"
   ],
-  "resource_type_specific": "EEG Dataset",
   "sizes": [
     "11.08 GB (54 files)"
   ],
@@ -52,30 +86,5 @@
     ".tsv",
     ".yml"
   ],
-  "description": "EEG recordings from 51 subject labels (52 recordings in total) collected for a study of neural responses to emotional displays (angry, happy, neutral) by politicians. The study examines mu rhythm event-related desynchronization and alpha suppression in the sensorimotor cortex, and whether it differs when emotions are shown by in-party versus out-party politicians. Data were recorded with a Biosemi system at 512 Hz and are provided in BIDS format as BDF files.",
-  "methods_description": "EEG was recorded with a Biosemi system at a sampling rate of 512 Hz during a mu rhythm task. The BDF files are copied unmodified into BIDS, with only header date, patient and recording fields anonymised.",
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "mu rhythm"
-    },
-    {
-      "term": "alpha suppression"
-    },
-    {
-      "term": "mu suppression"
-    },
-    {
-      "term": "emotional expression"
-    },
-    {
-      "term": "political polarization"
-    },
-    {
-      "term": "politicians"
-    }
-  ],
-  "source_hash": "ccb386443684b71329132633863bae3ab49e7b3426244099c33fce490426f775"
+  "source_hash": "85b76b90dc66b87007554e5cad1a28f57c69387820a016c8ac164c2fe191aa7b"
 }
