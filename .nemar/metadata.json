@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "enriched",
   "title": "Data of paper: \"Neural responses to emotional displays by politicians\"",
-  "description": "Raw 64-channel scalp EEG (BioSemi, 512 Hz) from 51 Dutch participants who watched dynamic emotional displays (angry, happy, neutral) by in-party politicians, out-party politicians and non-politicians. A Go/No-Go mimicry task was used to study mu and alpha suppression. The dataset contains one continuous raw recording per participant, except for one participant who has two recordings (a 2 s file and a ~34 min run-2). Converted to BIDS from a figshare deposit.",
-  "methods_description": "EEG was recorded with a BioSemi ActiveTwo system (64 scalp electrodes, mastoid references M1/M2, horizontal and vertical EOG) at 512 Hz. Each trial presented a 6 s video of an emotional display followed by a Go or No-Go cue to mimic or suppress the expression. Recordings are raw, with no filtering, re-referencing, resampling or epoching.",
+  "description": "Raw 64-channel scalp EEG (BioSemi, 512 Hz) from 51 Dutch participants who watched dynamic emotional displays (angry, happy, neutral) by in-party politicians, out-party politicians and non-politicians. A Go/No-Go mimicry task was used to study mu and alpha suppression. The dataset contains 52 continuous unprocessed recordings from the main experiment: one per participant, except one participant who has two (a 2 s initial file and a second ~34 min recording labelled run-2). Converted to BIDS from a Figshare record.",
+  "methods_description": "EEG was recorded with a BioSemi ActiveTwo system at 512 Hz using 64 scalp electrodes, mastoid electrodes (M1, M2), two EOG channels and a trigger channel. Each trial showed a 6 s video of an emotional display, followed by a Go or No-Go cue to mimic or suppress the expression. The recordings are raw, with no filtering, re-referencing, resampling or epoching.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -22,25 +22,25 @@
       "term": "alpha suppression"
     },
     {
-      "term": "emotional displays"
+      "term": "emotional expressions"
     },
     {
       "term": "politicians"
     },
     {
+      "term": "facial mimicry"
+    },
+    {
       "term": "Go/No-Go task"
     },
     {
-      "term": "mimicry"
-    },
-    {
-      "term": "political psychology"
-    },
-    {
-      "term": "facial expressions"
+      "term": "political affiliation"
     },
     {
       "term": "in-party and out-party leaders"
+    },
+    {
+      "term": "BioSemi"
     }
   ],
   "related_identifiers": [
@@ -86,5 +86,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "85b76b90dc66b87007554e5cad1a28f57c69387820a016c8ac164c2fe191aa7b"
+  "source_hash": "ef485714421b0a722b75928b9986b4afdb20da404fa0aabe2de2374a3ab0254e"
 }
